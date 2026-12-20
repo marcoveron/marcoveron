@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Marco 👋
 
-<!--
-**marcoveron/marcoveron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineer based in Paraguay 🇵🇾
 
-Here are some ideas to get you started:
+I love building things that are useful and have real impact. I'm very
+organized and detail-oriented.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about understanding how things work at a low level, and
+cybersecurity taught me a lot about that. I also love data: bringing
+order to it and turning it into impact.
+
+I'm always working on several projects and always learning.
+
+## Tech stack
+PostgreSQL · SQL · Python · Docker · Linux · Bash · Git
